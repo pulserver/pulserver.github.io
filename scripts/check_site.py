@@ -7,7 +7,7 @@ from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = {"pulserver", "pypulseqpp", "blochsim", "bartorch", "pulserver-virtual-scanner",
-          "MaRGE", "pulserver-contrib", "pulserver-shuffling", "pulserver-experiments"}
+          "MaRGE", "pulserver-contrib", "pulserver-shuffling", "pulserver-experiments", "pulserver-plugin-template"}
 
 
 class Page(HTMLParser):
