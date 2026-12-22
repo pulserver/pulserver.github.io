@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 112" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 128" role="img" aria-labelledby="title desc">
 <title id="title">blochsim</title>
-<desc id="desc">A Bloch sphere with the magnetization vector at the end of its precessing excitation path</desc>
-<g transform="translate(56 56)">
+<desc id="desc">A Bloch sphere with a precessing magnetization vector, followed by the wordmark blochsim</desc>
+<g transform="translate(60 64)">
 <circle r="46.0" fill="none" stroke="#e8eef3" stroke-width="4"/>
 <path d="M-46.0 0 A46.0 17.23 0 0 1 46.0 0" fill="none" stroke="#6f8394" stroke-width="2" stroke-dasharray="4 4"/>
 <path d="M-46.0 0 A46.0 17.23 0 0 0 46.0 0" fill="none" stroke="#6f8394" stroke-width="2"/>
@@ -15,4 +15,5 @@
 <polygon points="37.68,9.88 27.45,13.40 30.50,1.80" fill="#5b9bd0"/>
 <circle r="4.5" fill="#5b9bd0"/>
 </g>
+<text x="128" y="96" font-family="Arial,Helvetica,sans-serif" font-size="96"><tspan fill="#5b9bd0">bloch</tspan><tspan fill="#ffbe2e" font-weight="700">sim</tspan></text>
 </svg>

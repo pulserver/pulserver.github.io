@@ -43,19 +43,66 @@
 
     <section id="software" aria-labelledby="software-heading">
       <h2 id="software-heading">Software</h2>
-      <div class="table-container" role="region" aria-label="Software packages" tabindex="0">
-        <table>
-          <thead><tr><th scope="col">Package</th><th scope="col">Purpose</th><th scope="col">Links</th></tr></thead>
-          <tbody>
-            <tr><th scope="row"><span class="package-name"><span class="package-mark" aria-hidden="true"><img class="logo-light" src="icon.svg" alt="" width="36" height="36"><img class="logo-dark" src="icon-dark.svg" alt="" width="36" height="36"></span>Pulserver</span></th><td>Sequence plugins, scanner protocols, acquisition preparation and reconstruction services.</td><td><a href="https://pulserver.github.io/pulserver/">Docs</a><br><a href="https://github.com/pulserver/pulserver">Source</a></td></tr>
-            <tr><th scope="row"><span class="package-name"><span class="package-mark" aria-hidden="true"><img class="logo-light" src="pypulseqpp-mark.svg" alt="" width="36" height="36"><img class="logo-dark" src="pypulseqpp-mark-dark.svg" alt="" width="36" height="36"></span>pypulseqpp</span></th><td>Pulseq sequence design, sampling patterns and whole-scan checks.</td><td><a href="https://pulserver.github.io/pypulseqpp/">Docs</a><br><a href="https://github.com/pulserver/pypulseqpp">Source</a></td></tr>
-            <tr><th scope="row"><span class="package-name"><span class="package-mark" aria-hidden="true"><img class="logo-light" src="blochsim-mark.svg" alt="" width="36" height="36"><img class="logo-dark" src="blochsim-mark-dark.svg" alt="" width="36" height="36"></span>BlochSim</span></th><td>Magnetization and signal models for simulation, parameter estimation and sequence optimization.</td><td><a href="https://pulserver.github.io/blochsim/">Docs</a><br><a href="https://github.com/pulserver/blochsim">Source</a></td></tr>
-            <tr><th scope="row"><span class="package-name"><span class="package-mark" aria-hidden="true"><img class="logo-light" src="bartorch-mark.svg" alt="" width="36" height="36"><img class="logo-dark" src="bartorch-mark-dark.svg" alt="" width="36" height="36"></span>BARTorch</span></th><td>BART operators, solvers and reconstruction methods through PyTorch-compatible interfaces.</td><td><a href="https://pulserver.github.io/bartorch/">Docs</a><br><a href="https://github.com/pulserver/bartorch">Source</a></td></tr>
-            <tr><th scope="row">Virtual Scanner</th><td>Acquisition simulation on a phantom, combining magnetization modelling, spatial encoding and reconstruction.</td><td><a href="https://pulserver.github.io/pulserver-virtual-scanner/">Docs</a><br><a href="https://github.com/pulserver/pulserver-virtual-scanner">Source</a></td></tr>
-            <tr><th scope="row">MaRGE</th><td>Browser-based graphical console for the virtual scanner, adapted from the MaRCoS Graphical Environment.</td><td><a href="https://pulserver.github.io/MaRGE/">Open console</a><br><a href="https://github.com/pulserver/MaRGE">Source</a></td></tr>
-          </tbody>
-        </table>
-      </div>
+      <ul class="software-list" aria-label="Software packages" role="list">
+        <li>
+          <article class="software-project" aria-labelledby="pulserver-heading">
+            <div class="software-logo" aria-hidden="true">
+              <img class="logo-light" src="pulserver-logo.svg" alt="" width="220" height="54">
+              <img class="logo-dark" src="pulserver-logo-dark.svg" alt="" width="220" height="54">
+            </div>
+            <h3 id="pulserver-heading">Pulserver</h3>
+            <p>Sequence plugins, scanner protocols, acquisition preparation and reconstruction services.</p>
+            <div class="software-links"><a href="https://pulserver.github.io/pulserver/">Documentation</a><a href="https://github.com/pulserver/pulserver">Source</a></div>
+          </article>
+        </li>
+        <li>
+          <article class="software-project" aria-labelledby="pypulseqpp-heading">
+            <div class="software-logo" aria-hidden="true">
+              <img class="logo-light" src="pypulseqpp-logo.svg" alt="" width="220" height="54">
+              <img class="logo-dark" src="pypulseqpp-logo-dark.svg" alt="" width="220" height="54">
+            </div>
+            <h3 id="pypulseqpp-heading">pypulseqpp</h3>
+            <p>Pulseq sequence design, sampling patterns and whole-scan checks.</p>
+            <div class="software-links"><a href="https://pulserver.github.io/pypulseqpp/">Documentation</a><a href="https://github.com/pulserver/pypulseqpp">Source</a></div>
+          </article>
+        </li>
+        <li>
+          <article class="software-project" aria-labelledby="blochsim-heading">
+            <div class="software-logo" aria-hidden="true">
+              <img class="logo-light" src="blochsim-logo.svg" alt="" width="220" height="54">
+              <img class="logo-dark" src="blochsim-logo-dark.svg" alt="" width="220" height="54">
+            </div>
+            <h3 id="blochsim-heading">BlochSim</h3>
+            <p>Magnetization and signal models for simulation, parameter estimation and sequence optimization.</p>
+            <div class="software-links"><a href="https://pulserver.github.io/blochsim/">Documentation</a><a href="https://github.com/pulserver/blochsim">Source</a></div>
+          </article>
+        </li>
+        <li>
+          <article class="software-project" aria-labelledby="bartorch-heading">
+            <div class="software-logo" aria-hidden="true">
+              <img class="logo-light" src="bartorch-logo.svg" alt="" width="220" height="68">
+              <img class="logo-dark" src="bartorch-logo-dark.svg" alt="" width="220" height="68">
+            </div>
+            <h3 id="bartorch-heading">BARTorch</h3>
+            <p>BART operators, solvers and reconstruction methods through PyTorch-compatible interfaces.</p>
+            <div class="software-links"><a href="https://pulserver.github.io/bartorch/">Documentation</a><a href="https://github.com/pulserver/bartorch">Source</a></div>
+          </article>
+        </li>
+        <li>
+          <article class="software-project" aria-labelledby="virtual-scanner-heading">
+            <h3 id="virtual-scanner-heading">Virtual Scanner</h3>
+            <p>Acquisition simulation on a phantom, combining magnetization modelling, spatial encoding and reconstruction.</p>
+            <div class="software-links"><a href="https://pulserver.github.io/pulserver-virtual-scanner/">Documentation</a><a href="https://github.com/pulserver/pulserver-virtual-scanner">Source</a></div>
+          </article>
+        </li>
+        <li>
+          <article class="software-project" aria-labelledby="marge-heading">
+            <h3 id="marge-heading">MaRGE</h3>
+            <p>Browser-based graphical console for the virtual scanner, adapted from the MaRCoS Graphical Environment.</p>
+            <div class="software-links"><a href="https://pulserver.github.io/MaRGE/">Open console</a><a href="https://github.com/pulserver/MaRGE">Source</a></div>
+          </article>
+        </li>
+      </ul>
     </section>
 
     <section id="plugins" aria-labelledby="plugins-heading">

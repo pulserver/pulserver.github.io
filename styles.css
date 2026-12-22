@@ -5,7 +5,6 @@
   --muted: #57606a;
   --link: #0969da;
   --border: #d8dee4;
-  --table-header: #f6f8fa;
   --button-background: #f6f8fa;
   --focus: #0969da;
 }
@@ -17,7 +16,6 @@
   --muted: #a7b2bf;
   --link: #79b8ff;
   --border: #3b4653;
-  --table-header: #202832;
   --button-background: #252e39;
   --focus: #79b8ff;
 }
@@ -30,7 +28,6 @@
     --muted: #a7b2bf;
     --link: #79b8ff;
     --border: #3b4653;
-    --table-header: #202832;
     --button-background: #252e39;
     --focus: #79b8ff;
   }
@@ -50,7 +47,7 @@ body {
 .wrapper { max-width: 940px; margin: 0 auto; padding: 0 30px; }
 a { color: var(--link); text-decoration: none; }
 a:hover { text-decoration: underline; }
-a:focus-visible, button:focus-visible, .table-container:focus-visible {
+a:focus-visible, button:focus-visible {
   outline: 2px solid var(--focus);
   outline-offset: 4px;
 }
@@ -60,7 +57,7 @@ a:focus-visible, button:focus-visible, .table-container:focus-visible {
 .header-content { min-height: 94px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
 .brand { display: block; flex-shrink: 0; }
 .brand img { display: block; width: 220px; height: auto; }
-.brand .logo-dark, .package-mark .logo-dark { display: none; }
+.brand .logo-dark, .software-logo .logo-dark { display: none; }
 :root[data-theme="dark"] .logo-light { display: none; }
 :root[data-theme="dark"] .logo-dark { display: block; }
 @media (prefers-color-scheme: dark) {
@@ -90,16 +87,14 @@ h2 { margin: 32px 0 14px; font-size: 24px; }
 p { margin: 0 0 16px; }
 ul { padding-left: 24px; margin: 0 0 20px; }
 li { margin-bottom: 7px; }
-.table-container { max-width: 100%; overflow-x: auto; margin: 16px 0 24px; }
-table { border-collapse: collapse; width: 100%; font-size: 15px; text-align: left; }
-th, td { padding: 11px 13px; border: 1px solid var(--border); vertical-align: top; }
-thead { background: var(--table-header); }
-th { font-weight: 600; }
-tbody th { width: 20%; white-space: nowrap; }
-.package-name { display: flex; align-items: center; gap: 9px; }
-.package-mark { display: block; flex: 0 0 36px; }
-.package-mark img { display: block; width: 36px; height: 36px; object-fit: contain; }
-td:last-child { width: 19%; }
+.software-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; list-style: none; margin: 18px 0 28px; padding: 0; }
+.software-list > li { min-width: 0; margin: 0; }
+.software-project { display: flex; flex-direction: column; height: 100%; padding: 24px; border: 1px solid var(--border); border-radius: 6px; }
+.software-logo { display: flex; align-items: center; height: 70px; margin-bottom: 20px; }
+.software-logo img { display: block; width: 220px; max-width: 100%; height: auto; max-height: 70px; object-fit: contain; object-position: left center; }
+.software-project h3 { margin: 0 0 10px; font-size: 20px; line-height: 1.35; font-weight: 500; }
+.software-project p { margin: 0 0 20px; font-size: 15px; }
+.software-links { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: auto; font-size: 15px; }
 .projects { margin: 16px 0; }
 .projects dt { margin-top: 15px; font-weight: 600; }
 .projects dd { margin: 3px 0 0; }
@@ -116,23 +111,11 @@ td:last-child { width: 19%; }
   main.wrapper { padding-top: 27px; }
   h1 { font-size: 28px; }
   h2 { font-size: 23px; }
-  tbody th { width: 27%; white-space: normal; }
-  .package-name { flex-direction: column; align-items: flex-start; gap: 5px; }
-  td:last-child { width: 24%; }
-  th, td { padding: 10px 11px; }
 }
 
 @media (max-width: 550px) {
-  table, tbody { display: block; }
-  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-  tbody tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; border: 1px solid var(--border); padding: 12px; gap: 8px 12px; }
-  tbody tr + tr { border-top: 0; }
-  tbody th, tbody td { width: auto; border: 0; padding: 0; }
-  tbody th { align-self: center; }
-  tbody td:nth-child(2) { grid-row: 2; grid-column: 1 / -1; }
-  tbody td:last-child { width: auto; display: flex; align-items: center; gap: 10px; font-size: 14px; }
-  tbody td:last-child br { display: none; }
-  .package-name { flex-direction: row; align-items: center; gap: 9px; }
+  .software-list { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .software-project { padding: 22px; }
 }
 
 @media (max-width: 360px) {
