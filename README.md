@@ -33,3 +33,6 @@ repositories; access-controlled research work remains in its own repository.
 ## License
 
 [MIT](LICENSE).
+
+The wordmark and favicon reuse `docs/_static/pulserver-logo.svg` and
+`docs/_static/pulserver-mark.svg` from the Pulserver repository.
