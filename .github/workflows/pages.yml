@@ -18,7 +18,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: python scripts/check_site.py
-      - run: mkdir _site && cp index.html styles.css icon.svg pulserver-logo.svg _site/
+      - run: node --check theme.js
+      - run: mkdir _site && cp index.html styles.css theme.js *.svg _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

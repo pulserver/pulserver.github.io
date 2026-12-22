@@ -7,7 +7,7 @@ from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = {"pulserver", "pypulseqpp", "blochsim", "bartorch", "pulserver-virtual-scanner",
-          "MaRGE", "pulserver-contrib", "pulserver-shuffling", "pulserver-experiments", "pulserver-plugin-template"}
+          "MaRGE", "pulserver-contrib", "pulserver-shuffling", "pulserver-experiments", "pulserver-plugin-template", "pulserver.github.io"}
 
 
 class Page(HTMLParser):
@@ -38,4 +38,7 @@ for link in page.links:
         project = parsed.path.split("/")[2]
         assert project in PUBLIC, f"unlisted public repository {project}"
 assert len(page.ids) >= 5
+assert "theme-toggle" in page.ids, "missing visible-theme control"
+for asset in ("theme.js", "icon-dark.svg", "pulserver-logo-dark.svg"):
+    assert (ROOT / asset).is_file(), f"missing theme asset {asset}"
 print(f"Validated {len(page.links)} links/assets and {len(page.ids)} anchors")
