@@ -14,6 +14,8 @@ The header's light/dark button remembers the selected theme in local storage.
 Without a saved selection, the site follows the system colour preference.
 Both themes use the existing Pulserver logo variants. The control remains usable
 when storage is unavailable; without JavaScript, the page follows the system theme.
+The software table uses the existing package symbols alongside readable names,
+with matching variants for each theme.
 
 ## Preview and checks
 
@@ -58,3 +60,5 @@ repositories; access-controlled research work remains in its own repository.
 The wordmark and favicon reuse `docs/_static/pulserver-logo.svg`,
 `docs/_static/pulserver-mark.svg` and their dark variants from the Pulserver
 repository.
+The package symbols reuse the corresponding `docs/_static/*-mark.svg` and
+`*-mark-dark.svg` assets from pypulseqpp, BlochSim and BARTorch.

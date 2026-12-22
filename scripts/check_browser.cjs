@@ -16,9 +16,14 @@ async function assertTheme(page, theme) {
   if (await button.getAttribute('aria-pressed') !== String(theme === 'dark')) {
     throw new Error('theme control does not expose its selected state');
   }
-  if (!await page.locator('.logo-' + theme).isVisible()) throw new Error('wrong logo variant');
+  for (const logo of await page.locator('.logo-' + theme).all()) {
+    if (!await logo.isVisible()) throw new Error('wrong logo variant');
+    if (!await logo.evaluate(img => img.complete && img.naturalWidth > 0)) throw new Error('logo failed to load');
+  }
   const other = theme === 'light' ? 'dark' : 'light';
-  if (await page.locator('.logo-' + other).isVisible()) throw new Error('both logo variants are visible');
+  for (const logo of await page.locator('.logo-' + other).all()) {
+    if (await logo.isVisible()) throw new Error('both logo variants are visible');
+  }
 }
 
 (async () => {
@@ -90,7 +95,9 @@ async function assertTheme(page, theme) {
     const noJsPage = await noJsContext.newPage();
     await noJsPage.goto(url);
     if (await noJsPage.locator('#theme-toggle').isVisible()) throw new Error('inactive control visible without JavaScript');
-    if (!await noJsPage.locator('.logo-dark').isVisible()) throw new Error('system dark theme fails without JavaScript');
+    for (const logo of await noJsPage.locator('.logo-dark').all()) {
+      if (!await logo.isVisible()) throw new Error('system dark theme fails without JavaScript');
+    }
     console.log('No-JavaScript page rendering passed');
     await noJsContext.close();
     if (errors.length) throw new Error(errors.join('\n'));
